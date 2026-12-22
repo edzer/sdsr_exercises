@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 <meta charset="UTF-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <title>17&nbsp; Spatial econometrics models – Spatial Data Science</title>
 <style>
@@ -74,7 +74,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
@@ -1184,36 +1184,36 @@ window.Quarto = {
 <span><span class="co"># ========================================================</span></span>
 <span><span class="co"># Simulated standard errors</span></span>
 <span><span class="co">#                      Direct    Indirect       Total</span></span>
-<span><span class="co"># size dy/dx        0.3682053   2.7109631   2.8645426</span></span>
-<span><span class="co"># age dy/dx         1.0671774   6.3293169   6.7166114</span></span>
-<span><span class="co"># dist_metro dy/dx  0.2217533   0.3099387   0.1963117</span></span>
-<span><span class="co"># foreigners dy/dx 11.7631580  48.2918234  60.0073671</span></span>
-<span><span class="co"># prgreensp dy/dx   8.4950121  34.9511376  43.4049909</span></span>
-<span><span class="co"># popdens dy/dx    54.0718022 222.3840946 276.2447290</span></span>
-<span><span class="co"># museums dy/dx    11.2057293  46.2157262  57.3816172</span></span>
-<span><span class="co"># airbnb dy/dx      0.1727413   0.7105448   0.8825958</span></span>
+<span><span class="co"># size dy/dx        0.3608196   2.6248197   2.7543288</span></span>
+<span><span class="co"># age dy/dx         1.0573064   6.0859536   6.4203706</span></span>
+<span><span class="co"># dist_metro dy/dx  0.2174157   0.3132259   0.2018371</span></span>
+<span><span class="co"># foreigners dy/dx 11.7204939  48.1263940  59.8002084</span></span>
+<span><span class="co"># prgreensp dy/dx   8.4018557  34.5434579  42.9076105</span></span>
+<span><span class="co"># popdens dy/dx    53.9206747 222.3635474 276.0881156</span></span>
+<span><span class="co"># museums dy/dx    11.0314466  45.1053055  56.0934421</span></span>
+<span><span class="co"># airbnb dy/dx      0.1720366   0.7041171   0.8754034</span></span>
 <span><span class="co"># </span></span>
 <span><span class="co"># Simulated z-values:</span></span>
 <span><span class="co">#                       Direct   Indirect      Total</span></span>
-<span><span class="co"># size dy/dx         8.7995133  2.6896559  3.6765331</span></span>
-<span><span class="co"># age dy/dx        -21.6058656  1.7405528 -1.7926868</span></span>
-<span><span class="co"># dist_metro dy/dx   1.2009598 -1.4869005 -0.9909301</span></span>
-<span><span class="co"># foreigners dy/dx  -0.4449565 -0.4358879 -0.4380115</span></span>
-<span><span class="co"># prgreensp dy/dx    0.6911779  0.6808604  0.6835253</span></span>
-<span><span class="co"># popdens dy/dx     -0.4195713 -0.4144936 -0.4158043</span></span>
-<span><span class="co"># museums dy/dx     -0.2873789 -0.2811134 -0.2825321</span></span>
-<span><span class="co"># airbnb dy/dx       0.4872799  0.4784780  0.4805749</span></span>
+<span><span class="co"># size dy/dx         8.9945241  2.7995983  3.8462516</span></span>
+<span><span class="co"># age dy/dx        -21.8133229  1.7827286 -1.9023453</span></span>
+<span><span class="co"># dist_metro dy/dx   1.2404764 -1.4901095 -0.9762416</span></span>
+<span><span class="co"># foreigners dy/dx  -0.4359331 -0.4263115 -0.4285301</span></span>
+<span><span class="co"># prgreensp dy/dx    0.7045081  0.6953593  0.6977617</span></span>
+<span><span class="co"># popdens dy/dx     -0.4354368 -0.4309900 -0.4321646</span></span>
+<span><span class="co"># museums dy/dx     -0.3432291 -0.3366414 -0.3381969</span></span>
+<span><span class="co"># airbnb dy/dx       0.5134162  0.5043618  0.5065734</span></span>
 <span><span class="co"># </span></span>
 <span><span class="co"># Simulated p-values:</span></span>
 <span><span class="co">#                  Direct  Indirect  Total     </span></span>
-<span><span class="co"># size dy/dx       &lt; 2e-16 0.0071526 0.00023643</span></span>
-<span><span class="co"># age dy/dx        &lt; 2e-16 0.0817620 0.07302302</span></span>
-<span><span class="co"># dist_metro dy/dx 0.22977 0.1370411 0.32171969</span></span>
-<span><span class="co"># foreigners dy/dx 0.65635 0.6629181 0.66137798</span></span>
-<span><span class="co"># prgreensp dy/dx  0.48945 0.4959598 0.49427496</span></span>
-<span><span class="co"># popdens dy/dx    0.67480 0.6785127 0.67755319</span></span>
-<span><span class="co"># museums dy/dx    0.77382 0.7786234 0.77753552</span></span>
-<span><span class="co"># airbnb dy/dx     0.62606 0.6323100 0.63081863</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span><span class="co"># size dy/dx       &lt; 2e-16 0.0051166 0.00011994</span></span>
+<span><span class="co"># age dy/dx        &lt; 2e-16 0.0746305 0.05712602</span></span>
+<span><span class="co"># dist_metro dy/dx 0.21480 0.1361954 0.32894473</span></span>
+<span><span class="co"># foreigners dy/dx 0.66289 0.6698809 0.66826524</span></span>
+<span><span class="co"># prgreensp dy/dx  0.48112 0.4868302 0.48532621</span></span>
+<span><span class="co"># popdens dy/dx    0.66325 0.6664756 0.66562176</span></span>
+<span><span class="co"># museums dy/dx    0.73143 0.7363872 0.73521481</span></span>
+<span><span class="co"># airbnb dy/dx     0.60766 0.6140072 0.61245415</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>The values and standard errors of the spatial coefficients suggest numerical problems in finding an optimum where the two coefficients are equally strong but with opposing signs:</p>
 <div class="cell">
@@ -1235,21 +1235,21 @@ window.Quarto = {
 <span><span class="co"># ========================================================</span></span>
 <span><span class="co"># Simulated standard errors</span></span>
 <span><span class="co">#                     Direct  Indirect     Total</span></span>
-<span><span class="co"># size dy/dx       0.3693530 2.8817523 3.0344038</span></span>
-<span><span class="co"># age dy/dx        1.0893014 6.5696844 7.0034720</span></span>
-<span><span class="co"># dist_metro dy/dx 0.2179808 0.3107493 0.2021804</span></span>
+<span><span class="co"># size dy/dx       0.3681501 2.7384515 2.8921120</span></span>
+<span><span class="co"># age dy/dx        1.0311412 6.6419433 7.0330463</span></span>
+<span><span class="co"># dist_metro dy/dx 0.2137222 0.3032175 0.2003447</span></span>
 <span><span class="co"># </span></span>
 <span><span class="co"># Simulated z-values:</span></span>
-<span><span class="co">#                      Direct  Indirect     Total</span></span>
-<span><span class="co"># size dy/dx         9.115821  3.216523  4.164304</span></span>
-<span><span class="co"># age dy/dx        -20.893272  2.587298 -0.822640</span></span>
-<span><span class="co"># dist_metro dy/dx   1.395912 -2.133230 -1.773752</span></span>
+<span><span class="co">#                      Direct  Indirect      Total</span></span>
+<span><span class="co"># size dy/dx         9.116869  3.374635  4.3558652</span></span>
+<span><span class="co"># age dy/dx        -22.105521  2.526535 -0.8549374</span></span>
+<span><span class="co"># dist_metro dy/dx   1.319661 -2.109796 -1.7853538</span></span>
 <span><span class="co"># </span></span>
 <span><span class="co"># Simulated p-values:</span></span>
-<span><span class="co">#                  Direct  Indirect  Total    </span></span>
-<span><span class="co"># size dy/dx       &lt; 2e-16 0.0012975 3.123e-05</span></span>
-<span><span class="co"># age dy/dx        &lt; 2e-16 0.0096732 0.410713 </span></span>
-<span><span class="co"># dist_metro dy/dx 0.16274 0.0329059 0.076104</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span><span class="co">#                  Direct  Indirect   Total     </span></span>
+<span><span class="co"># size dy/dx       &lt; 2e-16 0.00073914 1.3254e-05</span></span>
+<span><span class="co"># age dy/dx        &lt; 2e-16 0.01151940 0.392586  </span></span>
+<span><span class="co"># dist_metro dy/dx 0.18695 0.03487592 0.074204</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>The same problem occurs without the municipality department level variables; the impacts are being driven by the large spatial coefficient on the lagged response:</p>
 <div class="cell">
